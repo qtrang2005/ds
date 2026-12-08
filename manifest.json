@@ -1,0 +1,16 @@
+{
+  "name": "Ngôi Sao Cinema",
+  "short_name": "Ngôi Sao Cinema",
+  "start_url": "./index.php",
+  "display": "standalone",
+  "background_color": "#0A0A12",
+  "theme_color": "#E11D48",
+  "icons": [
+    {
+      "src": "./taisan/anh/logo.webp?v=3",
+      "sizes": "1254x1254",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
